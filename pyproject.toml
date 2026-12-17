@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sitemap-health-checker"
+version = "1.0.0"
+description = "Crawl sitemap.xml (and sitemap indexes) concurrently and report broken links, redirects and slow pages to CSV/JSON."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahmat Ullah" }]
+keywords = ["seo", "sitemap", "broken-links", "crawler", "wordpress"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/rahmatanik/sitemap-health-checker"
+
+[project.scripts]
+sitemap-health = "sitemap_health.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
